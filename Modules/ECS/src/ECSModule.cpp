@@ -4,6 +4,7 @@
 #include <RiftCore/Core/ILogger.h>
 #include <iostream>
 
+
 namespace RiftCore {
 
     ECSModule::ECSModule()  = default;
@@ -52,6 +53,7 @@ namespace RiftCore {
         desc.description = "Entity Component System";
         return desc;
     }
+
 
     RIFTCORE_IMPLEMENT_MODULE(ECSModule)
 
