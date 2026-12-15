@@ -1,6 +1,7 @@
 ﻿#pragma once
 
 #include <RiftCore/Common/Types.h>
+
 namespace RiftCore {
 
     // ── Core built-in components ──────────────────────────────
