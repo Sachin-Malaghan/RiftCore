@@ -13,6 +13,7 @@
 
 #include <memory>
 
+
 #ifdef ECS_EXPORTS
     #define ECS_API RIFTCORE_EXPORT
 #else
