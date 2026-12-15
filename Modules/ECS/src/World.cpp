@@ -2,6 +2,7 @@
 #include <algorithm>
 #include <cassert>
 
+
 namespace RiftCore {
 
     World::World()  = default;
@@ -176,7 +177,6 @@ namespace RiftCore {
             auto it = pools_.find(type);
             if (it == pools_.end()) return;
         }
-
         RIFTCORE_UNUSED(fn);
     }
 
