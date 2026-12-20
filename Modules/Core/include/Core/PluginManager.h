@@ -29,6 +29,8 @@
 
 
 
+
+
 namespace RiftCore {
 
     struct PluginInfo {
