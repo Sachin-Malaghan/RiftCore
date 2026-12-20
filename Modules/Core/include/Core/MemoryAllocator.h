@@ -21,7 +21,6 @@
 
 
 
-
 namespace RiftCore {
 
     class CORE_API SystemAllocator : public IAllocator {
