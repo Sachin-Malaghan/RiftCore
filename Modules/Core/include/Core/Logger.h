@@ -23,8 +23,6 @@
 #endif
 
 
-
-
 namespace RiftCore {
 
     class ILogSink {
