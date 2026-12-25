@@ -11,13 +11,7 @@
 #include <unordered_map>
 #include <memory>
 #include <mutex>
-#include <vector>
-
-
-
-
-
-
+#include <vector
 
 #ifdef CORE_EXPORTS
     #define CORE_API RIFTCORE_EXPORT
