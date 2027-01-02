@@ -3,7 +3,6 @@
 
 
 
-
 namespace RiftCore {
 
     EventBus::EventBus()  = default;
